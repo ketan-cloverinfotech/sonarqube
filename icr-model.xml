@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model name="icr:icrModel" xmlns="http://www.alfresco.org/model/dictionary/1.0">
+
+  <description>ICR custom metadata</description>
+  <author>Clover</author>
+  <version>1.0</version>
+
+  <imports>
+    <import uri="http://www.alfresco.org/model/dictionary/1.0" prefix="d"/>
+    <import uri="http://www.alfresco.org/model/content/1.0" prefix="cm"/>
+  </imports>
+
+  <namespaces>
+    <namespace uri="http://www.example.com/model/icr/1.0" prefix="icr"/>
+  </namespaces>
+
+  <aspects>
+    <aspect name="icr:sourceMetadata">
+      <title>Source Metadata</title>
+      <properties>
+        <property name="icr:sourceCreatedDate">
+          <type>d:datetime</type>
+          <mandatory>false</mandatory>
+          <index enabled="true">
+            <atomic>true</atomic>
+            <stored>true</stored>
+          </index>
+        </property>
+      </properties>
+    </aspect>
+  </aspects>
+
+</model>

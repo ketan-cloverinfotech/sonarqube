@@ -1,0 +1,20 @@
+<alfresco-config>
+  <config evaluator="string-compare" condition="Remote">
+    <remote>
+      <endpoint>
+        <id>alfresco</id>
+        <name>Alfresco - user access</name>
+        <connector-id>alfresco</connector-id>
+        <endpoint-url>http://REPO_HOST:REPO_PORT/alfresco/s</endpoint-url>
+        <identity>user</identity>
+      </endpoint>
+      <endpoint>
+        <id>alfresco-noauth</id>
+        <name>Alfresco - no auth</name>
+        <connector-id>alfresco</connector-id>
+        <endpoint-url>http://REPO_HOST:REPO_PORT/alfresco/s</endpoint-url>
+        <identity>none</identity>
+      </endpoint>
+    </remote>
+  </config>
+</alfresco-config>
